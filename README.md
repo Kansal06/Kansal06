@@ -6,6 +6,7 @@ A collection of academic platforms, desktop tools, AI projects, and experiments.
 
 | Repository | Description |
 | --- | --- |
+| **OppSync** | Automated multi-platform database for hackathons, coding contests and student challenges, with 15-minute sync and SAC integration support. |
 | **sop_portal_v2** | Updated BITS Pilani project portal for faculty discovery and SOP, DOP and LOP applications. |
 | **huelingo** | Humanities elective guide with course comparisons, grading history, handouts and study resources. |
 | **bits-wifi-autologin** | Windows utility for automatically reconnecting to the BITS Wi-Fi captive portal. |
