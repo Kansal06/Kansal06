@@ -23,8 +23,6 @@ A collection of academic platforms, desktop tools, AI projects, and experiments.
 | Repository | Description |
 | --- | --- |
 | **[claude-council](https://github.com/Kansal06/claude-council)** | Claude Code plugin for getting second opinions from ChatGPT and Gemini. |
-| **[doc-reader](https://github.com/Kansal06/doc-reader)** | Initial repository setup for a document-reading project. |
-| **[Document-Reader](https://github.com/Kansal06/Document-Reader)** | Placeholder for a document-reading project; development not yet published. |
 | **[ideas-for-projects-people-would-use](https://github.com/Kansal06/ideas-for-projects-people-would-use)** | Fork of a curated list of software project ideas that solve real, everyday problems. |
 | **[caspian-sdk](https://github.com/Kansal06/caspian-sdk)** | Fork of an open-source SDK for connecting AI agents to multiple messaging platforms. |
 | **[Kansal06](https://github.com/Kansal06/Kansal06)** | GitHub profile README and project showcase. |
