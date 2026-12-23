@@ -6,6 +6,7 @@ A collection of academic platforms, desktop tools, AI projects, and experiments.
 
 | Repository | Description |
 | --- | --- |
+| **RepoDoctor** | Windows app that checks a GitHub repository for security problems, leaked passwords and code mistakes, scores it out of 100 and fixes the easy ones. |
 | **placementprep-ai** | AI placement-prep platform: mock interviews with an AI interviewer, coding practice, answer evaluation, reports and progress analytics. |
 | **OppSync** | Automated multi-platform database for hackathons, coding contests and student challenges, with 15-minute sync and SAC integration support. |
 | **sop_portal_v2** | Updated BITS Pilani project portal for faculty discovery and SOP, DOP and LOP applications. |
