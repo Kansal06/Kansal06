@@ -6,7 +6,6 @@ A collection of academic platforms, desktop tools, AI projects, and experiments.
 
 | Repository | Description |
 | --- | --- |
-| **RepoDoctor** | Windows app that checks a GitHub repository for security problems, leaked passwords and code mistakes, scores it out of 100 and fixes the easy ones. |
 | **placementprep-ai** | AI placement-prep platform: mock interviews with an AI interviewer, coding practice, answer evaluation, reports and progress analytics. |
 | **OppSync** | Automated multi-platform database for hackathons, coding contests and student challenges, with 15-minute sync and SAC integration support. |
 | **sop_portal_v2** | Updated BITS Pilani project portal for faculty discovery and SOP, DOP and LOP applications. |
@@ -23,6 +22,7 @@ A collection of academic platforms, desktop tools, AI projects, and experiments.
 
 | Repository | Description |
 | --- | --- |
+| **[RepoDoctor](https://github.com/Kansal06/RepoDoctor)** | Windows app that checks a GitHub repository for security problems, leaked passwords and code mistakes, scores it out of 100 and fixes the easy ones. |
 | **[claude-council](https://github.com/Kansal06/claude-council)** | Claude Code plugin for getting second opinions from ChatGPT and Gemini. |
 | **[ideas-for-projects-people-would-use](https://github.com/Kansal06/ideas-for-projects-people-would-use)** | Fork of a curated list of software project ideas that solve real, everyday problems. |
 | **[caspian-sdk](https://github.com/Kansal06/caspian-sdk)** | Fork of an open-source SDK for connecting AI agents to multiple messaging platforms. |
